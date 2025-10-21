@@ -1,0 +1,25 @@
+[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://bif2tgq887mxj"]
+
+[ext_resource type="Texture2D" uid="uid://d0qj3136p65y6" path="res://Assets/Spritesheet.png" id="1_l8urf"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wyyqj"]
+texture = ExtResource("1_l8urf")
+5:2/0 = 0
+5:2/0/z_index = 5
+4:3/0 = 0
+4:3/0/z_index = 5
+5:3/0 = 0
+5:3/0/z_index = 5
+3:4/0 = 0
+3:4/0/z_index = 5
+4:4/0 = 0
+4:4/0/z_index = 5
+5:4/0 = 0
+5:4/0/z_index = 5
+4:5/0 = 0
+4:5/0/z_index = 5
+5:5/0 = 0
+5:5/0/z_index = 5
+
+[resource]
+sources/0 = SubResource("TileSetAtlasSource_wyyqj")

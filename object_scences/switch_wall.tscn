@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://b8jnxbowm1d7k"]
+
+[ext_resource type="Texture2D" uid="uid://d0qj3136p65y6" path="res://Assets/Spritesheet.png" id="1_3c6lh"]
+[ext_resource type="Script" uid="uid://db57wnrgjflm2" path="res://Assets/scripts/switch_wall.gd" id="1_6bge4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3c6lh"]
+size = Vector2(16, 16)
+
+[node name="switch_wall" type="StaticBody2D"]
+script = ExtResource("1_6bge4")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_3c6lh")
+region_enabled = true
+region_rect = Rect2(80, 16, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_3c6lh")

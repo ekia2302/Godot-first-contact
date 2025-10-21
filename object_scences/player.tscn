@@ -1,0 +1,81 @@
+[gd_scene load_steps=11 format=3 uid="uid://c6itf6xvey6ly"]
+
+[ext_resource type="Script" uid="uid://co8hiauj50wxi" path="res://Assets/scripts/player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://d0qj3136p65y6" path="res://Assets/Spritesheet.png" id="2_i3pqv"]
+[ext_resource type="AudioStream" uid="uid://j7dy67u1vmyq" path="res://Assets/sounds/Jump.wav" id="3_i3pqv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wyyqj"]
+atlas = ExtResource("2_i3pqv")
+region = Rect2(0, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ymvu"]
+atlas = ExtResource("2_i3pqv")
+region = Rect2(16, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ajm2v"]
+atlas = ExtResource("2_i3pqv")
+region = Rect2(16, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3np5"]
+atlas = ExtResource("2_i3pqv")
+region = Rect2(0, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f4vhx"]
+atlas = ExtResource("2_i3pqv")
+region = Rect2(0, 80, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ajm2v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wyyqj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ymvu")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ajm2v")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p3np5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f4vhx")
+}],
+"loop": true,
+"name": &"run",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wyyqj"]
+radius = 7.0
+
+[node name="Player" type="CharacterBody2D"]
+z_index = 10
+collision_layer = 3
+script = ExtResource("1_onrkg")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_ajm2v")
+animation = &"jump"
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_wyyqj")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(2.33, 2.77)
+
+[node name="JumpSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_i3pqv")

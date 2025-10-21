@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3 uid="uid://dd8ux7tl73plg"]
+
+[ext_resource type="Script" uid="uid://c5iglygb7fo6c" path="res://Assets/scripts/level_end.gd" id="1_lmp1b"]
+[ext_resource type="Texture2D" uid="uid://d0qj3136p65y6" path="res://Assets/Spritesheet.png" id="1_v06a4"]
+[ext_resource type="AudioStream" uid="uid://ixfddrmb2baf" path="res://Assets/sounds/PowerUp.wav" id="3_xslxl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v06a4"]
+size = Vector2(16, 16)
+
+[node name="level_end" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_lmp1b")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = 5
+texture = ExtResource("1_v06a4")
+region_enabled = true
+region_rect = Rect2(80, 0, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_v06a4")
+
+[node name="EndSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_xslxl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
