@@ -6,7 +6,7 @@
 [ext_resource type="TileSet" uid="uid://bif2tgq887mxj" path="res://Assets/tilesets/decoration.tres" id="3_2agke"]
 [ext_resource type="PackedScene" uid="uid://dd8ux7tl73plg" path="res://object_scences/Level_end.tscn" id="5_hq3s0"]
 
-[node name="Level8" type="Node2D"]
+[node name="Level7" type="Node2D"]
 
 [node name="Background_music" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("1_k4rls")

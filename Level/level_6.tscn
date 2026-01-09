@@ -10,7 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://n8y3gfhkr046" path="res://object_scences/switch.tscn" id="8_rd883"]
 [ext_resource type="PackedScene" uid="uid://b8jnxbowm1d7k" path="res://object_scences/switch_wall.tscn" id="9_tpa7a"]
 
-[node name="Level7" type="Node2D"]
+[node name="Level6" type="Node2D"]
 
 [node name="Background_music" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("1_4p6fn")
