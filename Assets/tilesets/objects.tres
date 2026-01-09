@@ -1,8 +1,8 @@
 [gd_resource type="TileSet" load_steps=5 format=3 uid="uid://c7gk5dvalhltw"]
 
-[ext_resource type="PackedScene" uid="uid://bq6taxsfw8jmg" path="res://object_scences/slime.tscn" id="2_a7lne"]
-[ext_resource type="PackedScene" uid="uid://dwbq4kl06eluy" path="res://object_scences/spikes.tscn" id="3_c1hca"]
-[ext_resource type="PackedScene" uid="uid://c2n41lwuuaefs" path="res://object_scences/coin.tscn" id="4_2o1kt"]
+[ext_resource type="PackedScene" uid="uid://bq6taxsfw8jmg" path="res://Level_Gegenstände/slime.tscn" id="2_a7lne"]
+[ext_resource type="PackedScene" uid="uid://dwbq4kl06eluy" path="res://Level_Gegenstände/stacheln.tscn" id="3_c1hca"]
+[ext_resource type="PackedScene" uid="uid://c2n41lwuuaefs" path="res://Level_Gegenstände/muenze.tscn" id="4_2o1kt"]
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_hsbdp"]
 scenes/3/scene = ExtResource("2_a7lne")
