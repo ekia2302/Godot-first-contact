@@ -3,7 +3,7 @@ signal ended
 @export var transition = false
 @export var transition_path = "res://Level/level_1.tscn"
 @onready var end_sound: AudioStreamPlayer2D = $EndSound
-@onready var end = preload("res://object_scences/win_screen.tscn")
+@onready var end = preload("res://node_parts/win_screen.tscn")
 
 func _on_body_entered(body):
 	end_sound.play()

@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://dwbq4kl06eluy"]
 
 [ext_resource type="Texture2D" uid="uid://d0qj3136p65y6" path="res://Assets/Spritesheet.png" id="1_s0g1x"]
-[ext_resource type="PackedScene" uid="uid://b1qb67xis17l7" path="res://object_scences/killzone.tscn" id="2_nrdsm"]
+[ext_resource type="PackedScene" uid="uid://b1qb67xis17l7" path="res://node_parts/killzone.tscn" id="2_nrdsm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8fhau"]
 size = Vector2(14, 7)

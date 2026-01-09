@@ -1,16 +1,12 @@
-[gd_scene load_steps=10 format=4 uid="uid://cf0r6ik4t41qn"]
+[gd_scene load_steps=6 format=4 uid="uid://rfduupeax1ep"]
 
 [ext_resource type="TileSet" uid="uid://36arfxstdq6y" path="res://Assets/tilesets/map_layout.tres" id="1_f4tjc"]
 [ext_resource type="AudioStream" uid="uid://e08604giahvm" path="res://Assets/sounds/song.wav" id="1_k4rls"]
 [ext_resource type="PackedScene" uid="uid://c6itf6xvey6ly" path="res://object_scences/player.tscn" id="2_k4rls"]
 [ext_resource type="TileSet" uid="uid://bif2tgq887mxj" path="res://Assets/tilesets/decoration.tres" id="3_2agke"]
 [ext_resource type="PackedScene" uid="uid://dd8ux7tl73plg" path="res://object_scences/Level_end.tscn" id="5_hq3s0"]
-[ext_resource type="PackedScene" uid="uid://dwbq4kl06eluy" path="res://object_scences/spikes.tscn" id="6_s5eu6"]
-[ext_resource type="PackedScene" uid="uid://c2n41lwuuaefs" path="res://object_scences/coin.tscn" id="7_mxce0"]
-[ext_resource type="PackedScene" uid="uid://n8y3gfhkr046" path="res://object_scences/switch.tscn" id="8_aj4hn"]
-[ext_resource type="PackedScene" uid="uid://b8jnxbowm1d7k" path="res://object_scences/switch_wall.tscn" id="9_qrp66"]
 
-[node name="Level7" type="Node2D"]
+[node name="Level8" type="Node2D"]
 
 [node name="Background_music" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("1_k4rls")
@@ -31,34 +27,6 @@ position = Vector2(37, 622)
 metadata/_edit_lock_ = true
 
 [node name="level_end" parent="." instance=ExtResource("5_hq3s0")]
-position = Vector2(257, 632)
-
-[node name="Spikes" parent="." instance=ExtResource("6_s5eu6")]
-position = Vector2(8, 632)
-
-[node name="Coin" parent="." instance=ExtResource("7_mxce0")]
-position = Vector2(105, 633)
-
-[node name="Coin2" parent="." instance=ExtResource("7_mxce0")]
-position = Vector2(93, 633)
-
-[node name="switch" parent="." instance=ExtResource("8_aj4hn")]
-position = Vector2(171, 632)
-
-[node name="switch_wall" parent="." node_paths=PackedStringArray("switch") instance=ExtResource("9_qrp66")]
-position = Vector2(232, 632)
-switch = NodePath("../switch")
-
-[node name="switch_wall2" parent="." node_paths=PackedStringArray("switch") instance=ExtResource("9_qrp66")]
-position = Vector2(232, 616)
-switch = NodePath("../switch")
-
-[node name="switch_wall3" parent="." node_paths=PackedStringArray("switch") instance=ExtResource("9_qrp66")]
-position = Vector2(248, 616)
-switch = NodePath("../switch")
-
-[node name="switch_wall4" parent="." node_paths=PackedStringArray("switch") instance=ExtResource("9_qrp66")]
-position = Vector2(264, 616)
-switch = NodePath("../switch")
+position = Vector2(255, 632)
 
 [connection signal="ended" from="level_end" to="Player" method="_on_level_end_ended"]

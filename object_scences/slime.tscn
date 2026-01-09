@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bj3tlxtdb8a42" path="res://Assets/scripts/slime.gd" id="1_4l1t8"]
 [ext_resource type="Texture2D" uid="uid://d0qj3136p65y6" path="res://Assets/Spritesheet.png" id="2_ppcr1"]
-[ext_resource type="PackedScene" uid="uid://b1qb67xis17l7" path="res://object_scences/killzone.tscn" id="3_4l1t8"]
+[ext_resource type="PackedScene" uid="uid://b1qb67xis17l7" path="res://node_parts/killzone.tscn" id="3_4l1t8"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dcpy7"]
 atlas = ExtResource("2_ppcr1")
